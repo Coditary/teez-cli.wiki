@@ -50,13 +50,13 @@ Useful for tooling and debugging CI discovery issues.
 
 Common causes:
 
-1. **Missing anchor** — no `pytest.ini`, no `*.teez.lua`, etc.
-2. **Wrong directory** — point at the test root or CTest build folder
-3. **Missing plugins** — broken install; reinstall from [[Installation]]
-4. **Custom plugin not loaded** — set `plugins_dir` in config
+1. **Missing anchor**: no `pytest.ini`, no `*.teez.lua`, etc.
+2. **Wrong directory**: point at the test root or CTest build folder
+3. **Missing plugins**: broken install; reinstall from [[Installation]]
+4. **Custom plugin not loaded**: set `plugins_dir` in config
 
 ## Related
 
-- [[Configuration]] — `plugins`, `runners`, `projects`
-- [[Getting Started]] — first-time setup
+- [[Configuration]]: `plugins`, `runners`, `projects`
+- [[Getting Started]]: first-time setup
 - Plugin development: [teez-core Discovery](https://github.com/Coditary/teez-core/wiki/Discovery)

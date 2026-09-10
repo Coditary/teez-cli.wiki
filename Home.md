@@ -52,17 +52,17 @@ CI=1 teez run . --profile ci --report junit --report-output reports/junit.xml
 
 ## Chapters
 
-- **[[Installation]]** — ReqPack, tar.gz, local build
-- **[[Getting Started]]** — first run, workspace layout
-- **[[Configuration]]** — `teez.config.lua`, profiles, projects
-- **[[Commands Overview]]** — all subcommands
-- **[[Running Tests]]** — `run`, coverage collection, snapshots
-- **[[Listing Tests]]** — `list`, tree vs flat output
-- **[[Discovery]]** — how teez picks a runner
-- **[[Filtering]]** — file, type, name, CTest filters
-- **[[Output Modes]]** — default UI, `--simple`, `--json`, `--progress`
-- **[[Test Reports]]** — `--report json|junit`
-- **[[Coverage]]** — `--reporter lcov|cobertura|…`
-- **[[Profiles and CI]]** — `ci` vs `local`, env-based config
-- **[[Exit Codes]]** — `0`, `1`, `130`
-- **[[FAQ and Troubleshooting]]** — common problems
+- **[[Installation]]**: ReqPack, tar.gz, local build
+- **[[Getting Started]]**: first run, workspace layout
+- **[[Configuration]]**: `teez.config.lua`, profiles, projects
+- **[[Commands Overview]]**: all subcommands
+- **[[Running Tests]]**: `run`, coverage collection, snapshots
+- **[[Listing Tests]]**: `list`, tree vs flat output
+- **[[Discovery]]**: how teez picks a runner
+- **[[Filtering]]**: file, type, name, CTest filters
+- **[[Output Modes]]**: default UI, `--simple`, `--json`, `--progress`
+- **[[Test Reports]]**: `--report json|junit`
+- **[[Coverage]]**: `--reporter lcov|cobertura|…`
+- **[[Profiles and CI]]**: `ci` vs `local`, env-based config
+- **[[Exit Codes]]**: `0`, `1`, `130`
+- **[[FAQ and Troubleshooting]]**: common problems

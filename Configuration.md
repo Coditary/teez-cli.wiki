@@ -142,4 +142,4 @@ return {
 }
 ```
 
-Release binaries and sibling workspace builds embed the worker — this is usually not needed.
+Release binaries and sibling workspace builds embed the worker: this is usually not needed.

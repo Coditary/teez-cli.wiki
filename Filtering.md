@@ -59,7 +59,7 @@ teez run build -L "fast"
 
 ## Combining filters
 
-Worker filters compose (file AND type AND name). CTest flags are independent of worker flags — only the active runner's filters apply.
+Worker filters compose (file AND type AND name). CTest flags are independent of worker flags: only the active runner's filters apply.
 
 ## Filtered list before run
 

@@ -18,7 +18,7 @@ teez list .
 
 ### Flat
 
-One test id per line — ideal for scripting:
+One test id per line: ideal for scripting:
 
 ```bash
 teez list . --flat

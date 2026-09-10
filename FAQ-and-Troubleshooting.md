@@ -8,7 +8,7 @@
 
 1. Run from the correct directory (test root or CTest build folder).
 2. Ensure anchor files exist (`pytest.ini`, `*.teez.lua`, …).
-3. Reinstall teez from a recent release — plugins ship in `share/teez/plugins/` ([[Installation]]).
+3. Reinstall teez from a recent release: plugins ship in `share/teez/plugins/` ([[Installation]]).
 4. For dev builds, build with `teez-core` as sibling so plugins are available.
 5. Override with `plugins_dir` in `teez.config.lua` if using custom plugins.
 

@@ -19,8 +19,8 @@ teez init .
 
 This creates:
 
-- `teez.config.lua` — workspace settings
-- `plugins/README.md` — placeholder for custom plugins
+- `teez.config.lua`: workspace settings
+- `plugins/README.md`: placeholder for custom plugins
 
 Add a demo worker test:
 
@@ -87,7 +87,7 @@ See [[Discovery]] for details.
 
 ## Next steps
 
-- [[Configuration]] — profiles, runner overrides, parallel execution
-- [[Filtering]] — run a subset of tests
-- [[Profiles and CI]] — JUnit reports in CI
-- [[Coverage]] — export LCOV / Cobertura
+- [[Configuration]]: profiles, runner overrides, parallel execution
+- [[Filtering]]: run a subset of tests
+- [[Profiles and CI]]: JUnit reports in CI
+- [[Coverage]]: export LCOV / Cobertura

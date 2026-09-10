@@ -25,4 +25,4 @@ esac
 
 ## CI
 
-Most CI systems treat any non-zero exit as failure — `1` and `130` both fail the job. Use `130` detection only if you need to distinguish user cancellation from test failure.
+Most CI systems treat any non-zero exit as failure: `1` and `130` both fail the job. Use `130` detection only if you need to distinguish user cancellation from test failure.

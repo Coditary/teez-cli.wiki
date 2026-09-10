@@ -1,6 +1,6 @@
 # Coverage Export
 
-The `coverage` command **converts** coverage data between formats. It does not run tests — use `teez run . --with-coverage` first (when your runner supports it), then export.
+The `coverage` command **converts** coverage data between formats. It does not run tests. Use `teez run . --with-coverage` first (when your runner supports it), then export.
 
 ```bash
 teez coverage <path> --reporter <format> [options]

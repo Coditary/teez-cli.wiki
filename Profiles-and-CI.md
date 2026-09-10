@@ -54,9 +54,9 @@ jobs:
 
 teez returns standard codes (see [[Exit Codes]]):
 
-- `0` — success
-- `1` — failures or errors
-- `130` — interrupted
+- `0`: success
+- `1`: failures or errors
+- `130`: interrupted
 
 ```yaml
 - run: teez run . --simple

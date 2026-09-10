@@ -18,7 +18,7 @@ Best for local development.
 teez run . --simple
 ```
 
-Plain text stream — no status band. Use when:
+Plain text stream: no status band. Use when:
 
 - Terminal does not support ncurses
 - Output is captured in a log file
@@ -58,7 +58,7 @@ Ideal for VS Code extensions, custom dashboards, and CI parsers.
 teez list . --json
 ```
 
-Separate from run output — one object per discovered test.
+Separate from run output: one object per discovered test.
 
 ## Choosing a mode
 

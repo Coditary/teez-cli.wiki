@@ -39,7 +39,7 @@ tar xzf teez-0.1.1-linux-x86_64.tar.gz
 export PATH="$PWD/teez-0.1.1-linux-x86_64/bin:$PATH"
 ```
 
-Linux packages include bundled libraries (`lib/`) and plugins (`share/teez/plugins/`) — no separate plugin install needed.
+Linux packages include bundled libraries (`lib/`) and plugins (`share/teez/plugins/`): no separate plugin install needed.
 
 ## Build from source
 

@@ -44,9 +44,9 @@ The template includes commented examples for:
 - `types` for worker filtering
 - `profiles` with `test_report` for CI
 
-Edit `teez.config.lua` after init — see [[Configuration]].
+Edit `teez.config.lua` after init: see [[Configuration]].
 
 ## When not to use `init`
 
-- **Existing pytest project** — add a minimal `teez.config.lua` manually if needed; discovery works without init.
-- **Monorepo root** — init once at root with `projects` list rather than per-package.
+- **Existing pytest project**: add a minimal `teez.config.lua` manually if needed; discovery works without init.
+- **Monorepo root**: init once at root with `projects` list rather than per-package.
